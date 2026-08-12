@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务式指挥部（OpenCode 工作流）"
+  short_description: "统帅定方向，分队与子代理默认 Terra/max 并行执行"
+  default_prompt: "使用 $mission-command 执行本次具体行动；进入活动 COS 后，参谋长自主并行编组，所有正式分队和内部 Subagent 均显式使用 Terra/max，仅具备严格例外证据时使用 Sol/high；每个分队在同一任务中完成实现、自检、测试和返工，通过原生任务消息队列主动回报，再由参谋长按 A0/A1 验收并合并刷新态势。"
